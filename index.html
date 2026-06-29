@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Archna Sharma | Web Developer Portfolio</title>
+    <!-- Meta Descriptions for SEO -->
+    <meta name="description" content="Archna Sharma - Junior Web Developer specializing in WordPress, Shopify theme customization, and responsive HTML/CSS/JavaScript websites. View my projects and contact me.">
+    <meta name="keywords" content="Archna Sharma, Web Developer, WordPress Developer, Shopify Developer, Portfolio, Junior Developer, Responsive Web Design, Front-end Developer">
+    <meta name="author" content="Archna Sharma">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Archna Sharma | Web Developer Portfolio">
+    <meta property="og:description" content="Professional portfolio of Archna Sharma, Junior Web Developer, WordPress & Shopify Developer.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Custom Scroll Progress Bar -->
+    <div id="scroll-indicator"></div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <nav class="navbar" id="navbar">
+            <a href="#home" class="logo">
+                <span class="logo-accent">&lt;</span>Archna<span class="logo-accent">.Dev /&gt;</span>
+            </a>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active"><i class="fa-solid fa-house"></i> Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link"><i class="fa-solid fa-user"></i> About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link"><i class="fa-solid fa-code"></i> Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link"><i class="fa-solid fa-briefcase"></i> Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link"><i class="fa-solid fa-envelope"></i> Contact</a>
+                </li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle dark/light theme">
+                    <i class="fa-solid fa-sun icon-sun"></i>
+                    <i class="fa-solid fa-moon icon-moon"></i>
+                </button>
+
+                <!-- Mobile Hamburger Menu Button -->
+                <button class="hamburger" id="hamburger" aria-label="Open navigation menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="home">
+            <div class="hero-bg-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+            
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-subtitle">Welcome to My Portfolio</span>
+                    <h1 class="hero-title">Hi, I'm <span class="highlight">Archna Sharma</span></h1>
+                    <h2 class="hero-typing-wrapper">
+                        I am a&nbsp;<span class="typing-text" id="typing-text"></span><span class="typed-cursor">|</span>
+                    </h2>
+                    <p class="hero-description">
+                        Passionate and dedicated web developer specializing in WordPress, Shopify, and modern front-end technologies. I turn concepts into beautiful, responsive digital experiences.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary"><i class="fa-solid fa-eye"></i> View My Work</a>
+                        <a href="#contact" class="btn btn-outline"><i class="fa-solid fa-paper-plane"></i> Let's Talk</a>
+                    </div>
+                    <div class="hero-socials">
+                        <a href="mailto:archnasharma050@gmail.com" class="social-link" title="Email me" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                        <a href="tel:+918628978849" class="social-link" title="Call me" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+                        <a href="https://github.com" target="_blank" class="social-link" title="GitHub" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://linkedin.com" target="_blank" class="social-link" title="LinkedIn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="hero-image-wrapper">
+                    <div class="hero-glow-ring"></div>
+                    <div class="profile-card">
+                        <div class="profile-badge">
+                            <span class="badge-dot"></span> Available for Freelance & Full-time
+                        </div>
+                        <div class="profile-icon">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <div class="profile-stats">
+                            <div class="stat-item">
+                                <span class="stat-num">100%</span>
+                                <span class="stat-label">Responsive Designs</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-num">CMS</span>
+                                <span class="stat-label">WordPress & Shopify</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#about" class="scroll-down-indicator" aria-label="Scroll to About section">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+                <span class="arrow"></span>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section section" id="about">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">About Me</span>
+                    <h2 class="section-title">My Professional Journey</h2>
+                    <div class="section-underline"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-info scroll-reveal">
+                        <h3>Who I Am</h3>
+                        <p class="about-bio">
+                            I am a junior web developer based in Palampur, Himachal Pradesh. With a background rich in administrative computer systems and a master's education, I found my true passion in web development. I focus on creating fast, interactive, and beautiful websites using WordPress, Shopify, and modern web standards.
+                        </p>
+                        <p class="about-bio">
+                            I specialize in theme customization, landing page creation, and e-commerce setups. My goal is to build sites that not only look spectacular but also deliver exceptional performance and conversion-ready experiences.
+                        </p>
+                        
+                        <div class="strengths-wrapper">
+                            <h3>Key Strengths</h3>
+                            <div class="strengths-grid">
+                                <div class="strength-card">
+                                    <div class="strength-icon"><i class="fa-solid fa-bolt"></i></div>
+                                    <h4>Quick Learner</h4>
+                                    <p>Adapting fast to new tools & frameworks.</p>
+                                </div>
+                                <div class="strength-card">
+                                    <div class="strength-icon"><i class="fa-solid fa-face-smile"></i></div>
+                                    <h4>Positive Attitude</h4>
+                                    <p>Approaching challenges with constructive energy.</p>
+                                </div>
+                                <div class="strength-card">
+                                    <div class="strength-icon"><i class="fa-solid fa-users"></i></div>
+                                    <h4>Team Player</h4>
+                                    <p>Working seamlessly in collaborative spaces.</p>
+                                </div>
+                                <div class="strength-card">
+                                    <div class="strength-icon"><i class="fa-solid fa-puzzle-piece"></i></div>
+                                    <h4>Problem Solving</h4>
+                                    <p>Debugging layouts and custom theme logic.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-education scroll-reveal">
+                        <h3>Education & Experience</h3>
+                        
+                        <!-- Timeline -->
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">Current</div>
+                                <div class="timeline-content">
+                                    <h4>Junior Web Developer</h4>
+                                    <span class="timeline-sub">Freelancer & Practice Work</span>
+                                    <p>Customizing themes, building responsive web layouts, and setting up e-commerce stores on WordPress & Shopify. Implementing modern front-end layouts with clean HTML, CSS, and Bootstrap.</p>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">Computer Diploma</div>
+                                <div class="timeline-content">
+                                    <h4>Diploma in Computer Applications (DCA)</h4>
+                                    <span class="timeline-sub">Technical Training</span>
+                                    <p>Learned office automation, computer networking fundamentals, database management, and basic programming logic, laying a solid software foundation.</p>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">Post Graduation</div>
+                                <div class="timeline-content">
+                                    <h4>Master of Arts (M.A.)</h4>
+                                    <span class="timeline-sub">Higher Education</span>
+                                    <p>Refined research, analytical thinking, and documentation skills, crucial for analyzing client requirements and documentation.</p>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">Graduation</div>
+                                <div class="timeline-content">
+                                    <h4>Bachelor of Arts (B.A.)</h4>
+                                    <span class="timeline-sub">College Graduation</span>
+                                    <p>Developed core critical thinking, communication skills, and project coordination strategies.</p>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">Schooling</div>
+                                <div class="timeline-content">
+                                    <h4>12th Standard</h4>
+                                    <span class="timeline-sub">Modern Public School, Banuri</span>
+                                    <p>Completed higher secondary education with a focus on logical reasoning and presentation skills.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills-section section" id="skills">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">My Expertise</span>
+                    <h2 class="section-title">Skills & Technologies</h2>
+                    <div class="section-underline"></div>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- CMS & E-commerce -->
+                    <div class="skills-category scroll-reveal">
+                        <div class="category-header">
+                            <i class="fa-solid fa-store"></i>
+                            <h3>CMS & E-Commerce</h3>
+                        </div>
+                        <p class="category-description">Building feature-rich websites and scalable online stores with complex features and layouts.</p>
+                        
+                        <div class="skill-bars">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>WordPress Development</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner" data-width="90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Shopify Store Setup</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner" data-width="85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Theme Customization</span>
+                                    <span>92%</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner" data-width="92%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Frontend Development -->
+                    <div class="skills-category scroll-reveal">
+                        <div class="category-header">
+                            <i class="fa-solid fa-laptop-code"></i>
+                            <h3>Frontend Development</h3>
+                        </div>
+                        <p class="category-description">Writing clean, semantic, and modern layout code to build highly responsive, mobile-first websites.</p>
+                        
+                        <div class="skill-bars">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>HTML5 & CSS3</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner" data-width="95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Bootstrap Framework</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner" data-width="90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Responsive Web Design</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner" data-width="95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Basic JavaScript</span>
+                                    <span>70%</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner" data-width="70%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Design & Optimization -->
+                    <div class="skills-category scroll-reveal">
+                        <div class="category-header">
+                            <i class="fa-solid fa-magnifying-glass-chart"></i>
+                            <h3>Optimization & Best Practices</h3>
+                        </div>
+                        <p class="category-description">Ensuring web products are fast, readable by search engines, and built with modern standards.</p>
+                        
+                        <div class="skill-bars">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Basic SEO (Search Engine Optimization)</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner" data-width="80%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Cross-Browser Compatibility</span>
+                                    <span>88%</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner" data-width="88%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Speed Optimization</span>
+                                    <span>75%</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner" data-width="75%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects-section section" id="projects">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">My Work</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="section-underline"></div>
+                </div>
+                
+                <!-- Project Filters -->
+                <div class="project-filters scroll-reveal">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="wordpress">WordPress</button>
+                    <button class="filter-btn" data-filter="shopify">Shopify</button>
+                    <button class="filter-btn" data-filter="frontend">Frontend</button>
+                </div>
+                
+                <!-- Projects Grid -->
+                <div class="projects-grid scroll-reveal">
+                    <!-- Project 1: WordPress Practice Website -->
+                    <div class="project-card" data-category="wordpress">
+                        <div class="project-visual wordpress-visual">
+                            <i class="fa-brands fa-wordpress visual-icon"></i>
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <a href="#" class="project-action-link" title="Live Preview"><i class="fa-solid fa-link"></i></a>
+                                    <a href="#" class="project-action-link" title="View Code"><i class="fa-brands fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <div class="project-tags">
+                                <span class="tag">WordPress</span>
+                                <span class="tag">Elementor</span>
+                                <span class="tag">SEO</span>
+                            </div>
+                            <h3 class="project-card-title">WordPress Practice Website</h3>
+                            <p class="project-card-desc">
+                                A fully customized business website template showcasing modern page builders, custom header/footer widgets, SEO optimization, and clean contact channels.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Shopify Theme Customization -->
+                    <div class="project-card" data-category="shopify">
+                        <div class="project-visual shopify-visual">
+                            <i class="fa-brands fa-shopify visual-icon"></i>
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <a href="#" class="project-action-link" title="Live Preview"><i class="fa-solid fa-link"></i></a>
+                                    <a href="#" class="project-action-link" title="View Details"><i class="fa-solid fa-magnifying-glass"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <div class="project-tags">
+                                <span class="tag">Shopify</span>
+                                <span class="tag">Liquid Customization</span>
+                                <span class="tag">E-Commerce</span>
+                            </div>
+                            <h3 class="project-card-title">Shopify Theme Customization</h3>
+                            <p class="project-card-desc">
+                                E-commerce store implementation featuring product catalog organization, cart sidebar modifications, customized newsletter signups, and conversion rate optimizations.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Responsive Portfolio Website -->
+                    <div class="project-card" data-category="frontend">
+                        <div class="project-visual portfolio-visual">
+                            <i class="fa-solid fa-laptop-code visual-icon"></i>
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <a href="#" class="project-action-link" title="Live Preview"><i class="fa-solid fa-link"></i></a>
+                                    <a href="#" class="project-action-link" title="GitHub Code"><i class="fa-brands fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <div class="project-tags">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3 (Variables)</span>
+                                <span class="tag">Vanilla JS</span>
+                            </div>
+                            <h3 class="project-card-title">Creative Portfolio Website</h3>
+                            <p class="project-card-desc">
+                                A high-end interactive portfolio template featuring a responsive grid, beautiful hover effects, dark/light theme switching, and smooth dynamic layouts.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Landing Page using Bootstrap -->
+                    <div class="project-card" data-category="frontend">
+                        <div class="project-visual landing-visual">
+                            <i class="fa-solid fa-file-code visual-icon"></i>
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <a href="#" class="project-action-link" title="Live Preview"><i class="fa-solid fa-link"></i></a>
+                                    <a href="#" class="project-action-link" title="GitHub Code"><i class="fa-brands fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <div class="project-tags">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">Bootstrap</span>
+                                <span class="tag">Responsive</span>
+                            </div>
+                            <h3 class="project-card-title">SaaS Product Landing Page</h3>
+                            <p class="project-card-desc">
+                                Mobile-first promotional page designed using Bootstrap grids, dynamic animations, custom styled navigation bars, clean tables, and input elements.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section section" id="contact">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2 class="section-title">Let's Work Together</h2>
+                    <div class="section-underline"></div>
+                </div>
+                
+                <div class="contact-grid">
+                    <!-- Contact Cards info -->
+                    <div class="contact-info-wrapper scroll-reveal">
+                        <h3>Connect With Me</h3>
+                        <p class="contact-subtext">Have a project in mind, need a customized website, or looking for a developer to join your team? Send me a message and I'll get back to you shortly.</p>
+                        
+                        <div class="contact-cards">
+                            <div class="contact-item-card">
+                                <div class="contact-item-icon">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div class="contact-item-details">
+                                    <span>Email Me</span>
+                                    <a href="mailto:archnasharma050@gmail.com">archnasharma050@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item-card">
+                                <div class="contact-item-icon">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div class="contact-item-details">
+                                    <span>Call Me</span>
+                                    <a href="tel:+918628978849">+91 8628978849</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item-card">
+                                <div class="contact-item-icon">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div class="contact-item-details">
+                                    <span>Location</span>
+                                    <p>VPO Gugga Saloh, Tehsil Palampur, District Kangra (H.P.), India</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Professional Profiles -->
+                        <div class="social-profiles">
+                            <h4>Find me on:</h4>
+                            <div class="profile-links">
+                                <a href="https://github.com" target="_blank" class="profile-link"><i class="fa-brands fa-github"></i> GitHub</a>
+                                <a href="https://linkedin.com" target="_blank" class="profile-link"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Box -->
+                    <div class="contact-form-box scroll-reveal">
+                        <h3>Send a Message</h3>
+                        <form id="contact-form" class="contact-form" autocomplete="off">
+                            <div class="form-row">
+                                <div class="input-group">
+                                    <input type="text" id="form-name" required placeholder=" ">
+                                    <label for="form-name">Your Name</label>
+                                    <i class="fa-regular fa-user form-icon"></i>
+                                </div>
+                                <div class="input-group">
+                                    <input type="email" id="form-email" required placeholder=" ">
+                                    <label for="form-email">Your Email</label>
+                                    <i class="fa-regular fa-envelope form-icon"></i>
+                                </div>
+                            </div>
+                            
+                            <div class="input-group">
+                                <input type="text" id="form-subject" required placeholder=" ">
+                                <label for="form-subject">Subject</label>
+                                <i class="fa-regular fa-bookmark form-icon"></i>
+                            </div>
+
+                            <div class="input-group">
+                                <textarea id="form-message" required placeholder=" " rows="5"></textarea>
+                                <label for="form-message">Your Message</label>
+                                <i class="fa-regular fa-comment form-icon"></i>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">
+                                <span><i class="fa-regular fa-paper-plane"></i> Send Message</span>
+                            </button>
+                        </form>
+                        
+                        <!-- Toast Message Notification -->
+                        <div id="toast" class="toast">
+                            <div class="toast-content">
+                                <i class="fa-solid fa-circle-check toast-icon"></i>
+                                <div class="toast-message">
+                                    <span class="toast-title">Success</span>
+                                    <span class="toast-desc">Your message has been sent successfully!</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#home" class="footer-logo">
+                    <span class="logo-accent">&lt;</span>Archna<span class="logo-accent">.Dev /&gt;</span>
+                </a>
+                <p>Building high quality web products with modern standards, WordPress, and Shopify customization.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Archna Sharma. All Rights Reserved.</p>
+            <p>Designed with <i class="fa-solid fa-heart footer-heart"></i> for professional web projects.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
